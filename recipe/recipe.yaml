@@ -1,8 +1,8 @@
 schema_version: 1
 
 context:
-  version: 0.67b1
-  core_version: 1.46.1
+  version: "0.67b2"
+  core_version: 1.46.2
 
 package:
   name: opentelemetry-test-utils
@@ -10,10 +10,10 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/o/opentelemetry-test-utils/opentelemetry_test_utils-${{ version }}.tar.gz
-    sha256: f43644f5829fd49aa5e8544105b31bf3331d50274019a225f75794d4047239f2
+    sha256: 138fc2bbf94d39ecccdefa87c36c288181fa3722f12643a87c5181743b0bdc13
 
   - url: https://github.com/open-telemetry/opentelemetry-python/archive/refs/tags/v${{ core_version }}.tar.gz
-    sha256: 116ac503aa80badc54c10930acfa8eef89d55b05d2fb829c16b01e9b4c1d4363
+    sha256: d4404a181af772710b86157243f5d8b18d700269b8c06e8174f7bfde006e1585
     target_directory: upstream
 
 build:
